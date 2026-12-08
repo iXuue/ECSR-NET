@@ -1,6 +1,6 @@
-# ECSR-Net Core Model
+# ECSR-Net
 
-This directory contains the core ECSR-Net model implementation and the code-level description of its training path. The model combines temporal deformable encoding, ESUM event extraction, ECGR graph propagation, proposal prediction, temporal localization, and dense video captioning.
+This directory contains the ECSR-Net model implementation and the code-level description of its training path. The model combines temporal deformable encoding, ESUM event extraction, ECGR graph propagation, proposal prediction, temporal localization, and dense video captioning.
 
 ## 1. Model overview
 
@@ -37,7 +37,7 @@ ECSR prediction heads + LSTM-DSA caption head
 | $N$ | Number of ESUM semantic event nodes used to construct the ECGR graph. |
 | $d$ | Hidden dimension; the formal setting uses 512. |
 
-## 2. Core modules
+## 2. Model modules
 
 ### Main model
 
@@ -183,7 +183,7 @@ The training loader reads `train.json`, and the validation loader reads `val.jso
 
 The evaluation protocol follows CM², with temporal IoU thresholds 0.3, 0.5, 0.7, and 0.9. Reported caption metrics are CIDEr, METEOR, BLEU-4, and SODA$_c$; localization metrics are F1, Recall, and Precision. Main results are averaged over three seeds, and the revision reports mean ± standard deviation.
 
-## 4. Core training procedure
+## 4. Training procedure
 
 ### 4.1 Temporal encoding
 
@@ -257,7 +257,7 @@ Each training iteration then:
 
 ## 5. License and usage restrictions
 
-This core snapshot is released under the **ECSR-Net Research Reproduction License v1.0**, provided in the accompanying [`LICENSE`](LICENSE) file.
+This ECSR-Net snapshot is released under the **ECSR-Net Research Reproduction License v1.0**, provided in the accompanying [`LICENSE`](LICENSE) file.
 
 Permission is granted only to download and run the unmodified original ECSR-Net code and documentation for:
 
