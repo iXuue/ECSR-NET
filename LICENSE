@@ -1,0 +1,32 @@
+ECSR-Net Research Reproduction License v1.0
+
+Copyright (c) 2026 ECSR-Net Project
+
+1. Limited permission
+
+Permission is granted to download and run the unmodified original ECSR-Net core snapshot solely for:
+
+- reproducing the experiments and results described in the accompanying materials; and
+- non-commercial academic research, teaching, or evaluation directly related to reproduction.
+
+2. Restrictions
+
+Without prior written permission from the copyright holder, you may not:
+
+- use the code or its outputs for any commercial purpose or monetary advantage;
+- modify, adapt, translate, reverse engineer, or create derivative works from the code;
+- publicly redistribute, repackage, sublicense, sell, rent, or host the code or any derivative;
+- incorporate the code into a product, production system, commercial service, or hosted API; or
+- use the code or its outputs to provide a commercial service or to train a commercial model.
+
+3. Attribution and permitted copies
+
+Any permitted copy must retain this license, the accompanying README, and attribution to the ECSR-Net project. Any exception to this license requires prior written permission from the copyright holder.
+
+4. Third-party components
+
+This license applies only to the original ECSR-Net materials covered by this snapshot. Third-party components, including the deformable-attention C++/CUDA sources, remain subject to their original licenses and are not relicensed by this file. Users are responsible for complying with those licenses.
+
+5. Disclaimer
+
+The materials are provided "AS IS", without warranty of any kind, express or implied. To the maximum extent permitted by applicable law, the copyright holder is not liable for any claim, damages, or other liability arising from the use of the materials.
